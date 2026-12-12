@@ -2,6 +2,8 @@
 
 10 s / 960×540 / 24 fps
 
+![Contact sheet](docs/contact-sheet.png)
+
 ## Problem
 
 Media representations of gravitational waves usually employ glowing rings. This representation is inconsistent with the physics: gravitational waves are metric perturbations whose observable effect is the deflection of light and the deformation of the background field, not an emitting structure.
