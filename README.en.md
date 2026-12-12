@@ -42,6 +42,24 @@ After resampling, stars located on the wavefront are stretched into short arcs. 
 | `blackhole_gw_v6.mp4` | Current version (see Releases) |
 | `docs/` | Frame comparisons and parameter notes |
 
+## Files
+
+| File | Content |
+|---|---|
+| `render_blackhole.py` | Single-file renderer, no external assets |
+| `docs/parameters.md` | Parameters, field definition, timeline, measurements |
+| `docs/contact-sheet.png` | 12-frame contact sheet |
+| `docs/still-*.png` | Key frames |
+| `blackhole_gw_v6.mp4` | Film (also in Releases) |
+
+## Reproduction
+
+```bash
+pip install opencv-python numpy scipy
+python render_blackhole.py --still 6.8     # single frame, ~1.5 s
+python render_blackhole.py --video         # 240 frames, ~6 min
+```
+
 ## Status
 
 Migration in progress.

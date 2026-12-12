@@ -48,6 +48,24 @@
 | `blackhole_gw_v6.mp4` | 当前版本（见 Release） |
 | `docs/` | 分帧对照与参数说明 |
 
+## 文件
+
+| 文件 | 内容 |
+|---|---|
+| `render_blackhole.py` | 单文件渲染器，无外部素材依赖 |
+| `docs/parameters.md` | 参数说明、位移场定义、时间线与实测 |
+| `docs/contact-sheet.png` | 12 帧时间轴对照 |
+| `docs/still-*.png` | 关键单帧 |
+| `blackhole_gw_v6.mp4` | 成片（亦见 Releases） |
+
+## 复现
+
+```bash
+pip install opencv-python numpy scipy
+python render_blackhole.py --still 6.8     # 单帧，约 1.5 秒
+python render_blackhole.py --video         # 全片 240 帧，约 6 分钟
+```
+
 ## 状态
 
 迁移中。

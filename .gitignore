@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+frames/
+*.mp4
+!docs/*.mp4
+*.wav
+still_*.png
+```
+
