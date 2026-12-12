@@ -55,8 +55,8 @@
 | `render_blackhole.py` | 单文件渲染器，无外部素材依赖 |
 | `docs/parameters.md` | 参数说明、位移场定义、时间线与实测 |
 | `docs/contact-sheet.png` | 12 帧时间轴对照 |
-| `docs/still-*.png` | 关键单帧 |
-| `blackhole_gw_v6.mp4` | 成片（亦见 Releases） |
+| `docs/still-*.jpg` | 关键单帧 |
+| Releases | 成片 `blackhole_gw_v6.mp4` 与对照图 |
 
 ## 复现
 

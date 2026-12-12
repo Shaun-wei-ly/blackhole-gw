@@ -49,8 +49,8 @@ After resampling, stars located on the wavefront are stretched into short arcs. 
 | `render_blackhole.py` | Single-file renderer, no external assets |
 | `docs/parameters.md` | Parameters, field definition, timeline, measurements |
 | `docs/contact-sheet.png` | 12-frame contact sheet |
-| `docs/still-*.png` | Key frames |
-| `blackhole_gw_v6.mp4` | Film (also in Releases) |
+| `docs/still-*.jpg` | Key frames |
+| Releases | Film `blackhole_gw_v6.mp4` and contact sheet |
 
 ## Reproduction
 
